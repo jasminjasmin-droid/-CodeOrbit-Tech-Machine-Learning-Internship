@@ -1,26 +1,23 @@
-# Machine Learning Internship Projects – CodeOrbit Tech
+# CodeOrbit Tech – Machine Learning Internship
 
-Welcome to my Machine Learning Internship project repository!
+Welcome to my Machine Learning Internship project repository at **CodeOrbit Tech**.
 
-This repository contains the practical tasks completed as part of my one-month Machine Learning Internship at CodeOrbit Tech.
+This repository contains the practical projects completed as part of my one-month Machine Learning Internship. It demonstrates my learning and implementation of data preprocessing, exploratory data analysis, classification and regression techniques using Python.
+
+## Internship Overview
+
+- **Organization:** CodeOrbit Tech
+- **Domain:** Machine Learning
+- **Duration:** 1 Month
+- **Tools:** Python, Google Colab, GitHub
 
 ## Projects
 
-| Task | Project | Status |
-|---|---|---|
-| Task 1 | Data Preprocessing and Exploratory Data Analysis | Completed |
-| Task 2 | Classification Model | Upcoming |
-| Task 3 | Regression Model | Upcoming |
-
-## Technologies & Tools
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Google Colab
-- GitHub
+| Task | Project | Algorithm / Technique | Status |
+|---|---|---|---|
+| Task 1 | Data Preprocessing & Exploratory Data Analysis | Pandas, NumPy, Matplotlib, Seaborn | Completed |
+| Task 2 | Titanic Survival Prediction | Logistic Regression | Completed |
+| Task 3 | California Housing Price Prediction | Linear Regression | Completed |
 
 ## Repository Structure
 
@@ -33,21 +30,44 @@ CodeOrbit-Tech-Machine-Learning-Internship/
 │   └── README.md
 │
 ├── Task-2-Classification-Model/
+│   ├── CodeOrbit_Task2_Classification.ipynb
+│   └── README.md
 │
 ├── Task-3-Regression-Model/
+│   ├── CodeOrbit_Task3_Regression.ipynb
+│   └── README.md
 │
 └── README.md
 ```
 
-## Objective
+## Technologies Used
 
-To gain practical experience in data preprocessing, exploratory data analysis, classification, and regression through hands-on machine learning projects.
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Google Colab
+- GitHub
 
-## Internship
-**Organization:** CodeOrbit Tech  
-**Duration:** 1 Month  
-**Domain:** Machine Learning
+## Key Learning Outcomes
+
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Data visualization
+- Classification model development
+- Regression model development
+- Model evaluation and performance analysis
+- Working with real-world datasets
+- Project documentation and version control using GitHub
+
+## Repository Purpose
+
+The purpose of this repository is to document my practical learning journey in Machine Learning and showcase the implementation of fundamental machine learning concepts.
 
 ---
 
-More projects and updates will be added as the internship progresses.
+**Machine Learning Internship | CodeOrbit Tech**
+
+*Learning • Building • Exploring Machine Learning*
